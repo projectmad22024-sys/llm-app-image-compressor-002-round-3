@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Image Compressor CLI</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  #output { white-space: pre-wrap; border: 1px solid #ccc; padding: 10px; height: 300px; overflow-y: auto; }
+  button { margin-top: 10px; }
+</style>
+</head>
+<body>
+<h1>Image Compressor CLI</h1>
+<p>Upload a folder of PNG/JPG images to compress while preserving at least 85% visual quality.</p>
+<input type="file" id="folderInput" webkitdirectory multiple />
+<div id="output"></div>
+<button id="startBtn">Start Compression</button>
+<script src="script.js"></script>
+</body>
+</html>
